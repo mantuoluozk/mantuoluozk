@@ -18,7 +18,7 @@ I optimize LLM inference on DCUs and document what I learn from kernels, microbe
 
 ## Open-source contributions
 
-- **one-click-quant** · Fixed FP8 tail-block scaling in GLM-5.3 INT4 quantization. I contributed the fix, and `zhengyq-git` submitted the upstream PR. [Merged #38](https://github.com/HYGON-AI/one-click-quant/pull/38)
+- **one-click-quant** · Fixed FP8 tail-block scaling in GLM-5.3 INT4 quantization. [Merged #38](https://github.com/HYGON-AI/one-click-quant/pull/38)
 - **AISBench** · Corrected five LiveCodeBench v6 judges and added binary stdout capture. [#578](https://github.com/AISBench/benchmark/pull/578) · [#581](https://github.com/AISBench/benchmark/pull/581)
 - **LiveCodeBench** · Fixed binary stdin and stdout handling in the code-generation judge. [#161](https://github.com/LiveCodeBench/LiveCodeBench/pull/161)
 - **TensorRTX** · Added TensorRT 8 support for YOLOP. [Merged #1202](https://github.com/wang-xinyu/tensorrtx/pull/1202)
