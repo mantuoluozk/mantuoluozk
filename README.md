@@ -4,6 +4,8 @@
 
 I optimize LLM inference on DCUs and document what I learn from kernels, microbenchmarks, and serving experiments.
 
+[技术门户 · Technical Portfolio](https://mantuoluozk.github.io/)
+
 ## Featured work
 
 ### Qwen3.8-27B on BW100
