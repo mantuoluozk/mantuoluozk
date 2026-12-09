@@ -1,20 +1,18 @@
 # mantuoluozk
 
-**AI Infrastructure · LLM Inference · GPU Performance**
+**AI Infrastructure · LLM Inference · GPU/DCU Performance**
 
-I optimize LLM inference on DCUs and document what I learn from kernels, microbenchmarks, and serving experiments.
+I optimize LLM inference on DCUs and document what I learn from kernels, microbenchmarks, quantization, and serving experiments.
 
-[技术门户 · Technical Portfolio](https://mantuoluozk.github.io/)
+**[个人技术门户与全栈推理笔记总站 · mantuoluozk.github.io ↗](https://mantuoluozk.github.io/)**
 
 ## Featured work
 
-### Qwen3.8-27B on BW100
-
-**348.89 output tokens/s per DCU** on two BW100 accelerators. INT8, SGLang IFB / TP2, 4K input / 1K output, concurrency 27. All three runs met the project's latency limits. [Project and benchmark results](https://github.com/mantuoluozk/qwen38-27b-BW100)
-
-- **DCU microarchitecture** · Hardware analysis and HIP microbenchmarks. [DCU Microarchitecture Guide](https://github.com/mantuoluozk/dcu-microarch-guide)
-- **GPU kernels** · Triton competition implementations and a persistent LSTM kernel in HIP. [KernelSwift](https://github.com/mantuoluozk/kernelswift-2026-triton-kernels) · [Persistent LSTM](https://github.com/mantuoluozk/persistent_lstm_hip)
-- **Model quantization** · Layer selection, model adaptation, and interactive architecture diagrams. [Quantization Notes](https://github.com/mantuoluozk/hygon-quantization-notes)
+- **GLM-5.3 W4A8 Full-Stack Inference Optimization** · 20-card optimization handbook covering operator fusion, sparse index sharing, PD disaggregation, memory budgeting, BLAS tuning, and W4A8 grouped GEMM. [Read online ↗](https://mantuoluozk.github.io/inference/glm53-w4a8-handbook.html)
+- **Qwen3.8-27B on BW100** · **348.89 output tokens/s per DCU** on two BW100 accelerators (INT8, SGLang IFB / TP2, 4K input / 1K output, concurrency 27, all latency SLAs met). [Project & benchmarks](https://github.com/mantuoluozk/qwen38-27b-BW100)
+- **Model Quantization Notes** · Quantization principles, layer selection across 7 LLM families (`one-click-quant`), and an interactive model architecture diagram. [Read online ↗](https://mantuoluozk.github.io/quantization/one-click-quant.html) · [Interactive diagram ↗](https://mantuoluozk.github.io/quantization/architecture/index.html)
+- **DCU Microarchitecture** · Hardware analysis and HIP microbenchmarks. [Online Guide ↗](https://mantuoluozk.github.io/dcu-microarch-guide/) · [Repo](https://github.com/mantuoluozk/dcu-microarch-guide)
+- **GPU Kernels** · Triton competition implementations and a persistent LSTM kernel in HIP. [KernelSwift](https://github.com/mantuoluozk/kernelswift-2026-triton-kernels) · [Persistent LSTM](https://github.com/mantuoluozk/persistent_lstm_hip)
 
 ## Open-source contributions
 
